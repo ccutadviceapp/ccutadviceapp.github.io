@@ -1,0 +1,16 @@
+{
+  "privacy_url": "https://your-domain.com/privacy-policy",
+  "terms_url": "https://your-domain.com/terms-of-service",
+  "GPOnlyTraffic": "false",
+  "max_only": "true",
+  "max_sdk_key": "",
+  "max_inter_enable": "true",
+  "max_rewarded_enable": "true",
+  "max_inter_id": "775cfcfcfbbcf75d",
+  "max_rewarded_id": "0de360e64742d63e",
+  "interstitial_cooldown_sec": 30,
+  "max_interstitials_per_session": 50,
+  "min_actions_before_interstitial": 1,
+  "page_transition_inter_enable": "true",
+  "remote_refresh_interval_sec": 60
+}
