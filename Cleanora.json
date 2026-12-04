@@ -10,7 +10,7 @@
     "max_banner_id": "37400f8f72da63df",
     "max_inter_id": "09135053effc451c",
     "max_native_id": "",
-    "interstitial_cooldown_sec": "30",
+    "interstitial_cooldown_sec": "300",
     "max_interstitials_per_session": "50",
     "page_transition_inter_enable": "true",
     "remote_refresh_interval_sec": "60"
