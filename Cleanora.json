@@ -1,11 +1,17 @@
 {
-    "privacy_url" : "",
-    "GPOnlyTraffic" : "false",
-    "max_only" : "false",
-    "max_banner_enable" : "false",
-    "max_inter_enable" : "false",
-    "max_native_enable" : "false",
-    "max_banner_id": "",
-    "max_inter_id": "",
-    "max_native_id": ""
+    "privacy_url": "https://sites.google.com/view/cleanora--privacy-policy/home",
+    "terms_url": "https://sites.google.com/view/cleanora--privacy-policy/terms-of-service",
+    "GPOnlyTraffic": "false",
+    "max_only": "true",
+    "max_sdk_key": "JAHFbn1mfQ2p0rCRgkvxdk41uPAhZtuScoTqcvTGLXNkEhpwMy5xpA9p5PrdiOIXzTLrLP6wsSZwVxHs_Uuxn2",
+    "max_banner_enable": "false",
+    "max_inter_enable": "true",
+    "max_native_enable": "false",
+    "max_banner_id": "37400f8f72da63df",
+    "max_inter_id": "09135053effc451c",
+    "max_native_id": "",
+    "interstitial_cooldown_sec": "30",
+    "max_interstitials_per_session": "50",
+    "page_transition_inter_enable": "true",
+    "remote_refresh_interval_sec": "60"
 }
