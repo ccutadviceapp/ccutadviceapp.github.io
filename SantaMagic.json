@@ -8,7 +8,7 @@
   "max_rewarded_enable": "true",
   "max_inter_id": "775cfcfcfbbcf75d",
   "max_rewarded_id": "0de360e64742d63e",
-  "interstitial_cooldown_sec": 30,
+  "interstitial_cooldown_sec": 100,
   "max_interstitials_per_session": 50,
   "min_actions_before_interstitial": 1,
   "page_transition_inter_enable": "true",
